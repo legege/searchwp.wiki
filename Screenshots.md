@@ -1,0 +1,16 @@
+## Windows ##
+![http://searchwp.googlecode.com/svn/meta/searchwp-2.7-win7.png](http://searchwp.googlecode.com/svn/meta/searchwp-2.7-win7.png)
+![http://searchwp.googlecode.com/svn/meta/searchwp-2.7-win7-highlight.png](http://searchwp.googlecode.com/svn/meta/searchwp-2.7-win7-highlight.png)
+
+SearchWP 2.7 on Windows 7.
+
+
+## Mac OS X ##
+![http://searchwp.googlecode.com/svn/meta/searchwp-2.0-osx.png](http://searchwp.googlecode.com/svn/meta/searchwp-2.0-osx.png)
+![http://searchwp.googlecode.com/svn/meta/searchwp-2.0-osx-highlight.png](http://searchwp.googlecode.com/svn/meta/searchwp-2.0-osx-highlight.png)
+
+
+## Linux ##
+![http://searchwp.googlecode.com/svn/meta/searchwp-2.7-ubuntu14.04-full.png](http://searchwp.googlecode.com/svn/meta/searchwp-2.7-ubuntu14.04-full.png)
+
+SearchWP 2.7 on Ubuntu 14.04.

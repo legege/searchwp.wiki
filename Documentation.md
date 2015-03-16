@@ -1,0 +1,63 @@
+<h1>Documentation</h1>
+
+
+# Installation #
+
+If you have not installed SearchWP yet you can do so from [its add-on page](http://addons.mozilla.org/firefox/addon/searchwp/) on addons.mozilla.org.
+
+After installation you have to restart Firefox for the changes to take effect. On startup SearchWP will automatically add the highlighter button to the tool-bar. It should be located directly after the search-box as visible in the screen-shot below and you're good to go. If for some reason you do _not_ see the button you can try to add it manually as [described below](#Manually_adding,_moving_or_removing_the_highlighter_button.md).
+
+![http://searchwp.googlecode.com/svn/meta/doc_icon.png](http://searchwp.googlecode.com/svn/meta/doc_icon.png)
+
+## Manually adding, moving or removing the highlighter button ##
+
+If you want to manually (re-)add, move or remove the SearchWP highlighter button follow Mozilla's guidelines for [customizing Firefox](http://support.mozilla.org/kb/customize-firefox-controls-buttons-and-toolbars).
+
+In short you have to either navigate to _View > Toolbars > Customize..._ or right click somewhere on the tool-bar and choose _Customize..._ from the context menu.
+
+Find the highlighter button (labeled "Highlight") and drag it around with the mouse to a position of your liking. To remove the button simply pull it into the _Additional Tools and Features_ area and exit the customization dialog (you'll still be able to control SearchWP via the [options dialog](#Configuration.md) or by using [keyboard shortcuts](#Keyboard_Shortcuts_and_Mouse_Combinations.md)).
+
+# Usage #
+
+  * Jump-to-word buttons are enabled by default. Just enter some text into the search-box and hit enter (or click somewhere outside the box). Your search terms will turn into buttons. Just click on any of those word buttons and SearchWP will search the first occurrence of this word on the currently loaded page for you!
+  * To enable highlighting just click on the highlighter button. All occurrences of words entered in the search-box will be highlighted on the currently loaded page. Each search term will be highlighted in a different color so they are easily distinguishable.
+
+To see some examples of SearchWP in action have a look at our [screen shots page](Screenshots.md).
+
+## Configuration ##
+
+To configure SearchWP open its options dialog. It's accessible from Firefox's Add-ons Manager (_Tools > Add-ons_). Find SearchWP in the _Extensions_ tab and click _Options_. Alternatively you can access the options dialog by middle clicking the highlighter button.
+
+  * **Activate Highlighting** – Lets you activate highlighting of search terms on the page (it's functionality is identical to clicking the highlighter button).
+  * **Highlighting is case sensitive** – Makes the highlighting case sensitive (e.g. the search term _searchwp_ wouldn't highlight the capitalized version _SearchWP_ anymore). You can also activate case sensitive mode by holding the `Ctrl` or `Alt` key when clicking the highlighter button.
+  * **Minimum length for the words to be highlighted** – Words shorter than the chosen number won't be highlighted on the page.
+
+  * **Group word tokens in a single menu** – This activates an alternative way to display the jump-to-word buttons: Instead of turning the search terms themselves into buttons, a single (space-saving) button is added. Clicking this button expands the list of jump-to-word buttons.
+
+Note that most of these options are also accessible by using the handy keyboard shortcuts and mouse combinations described in the next section!
+
+## Keyboard Shortcuts and Mouse Combinations ##
+
+| | **Keyboard shortcut(s)** | **Mouse Combination(s)** |
+|:|:-------------------------|:-------------------------|
+| **Enable highlighting** | `F8` | `left click` (on highlighter button) |
+| **Enable case sensitive highlighting** | `Ctrl + F8`   **or**   `Alt + F8` |  `Ctrl + left click` (on highlighter button)   **or**   `Alt + left click` (on highlighter button) |
+|  |  |  |
+| **Repeat last jump-to-word search** | `F3` | `left click` (on jump-to-word button)   **or**<br><code>mouse wheel down</code> (while on a jump-to-word button) <br>
+<tr><td> <b>Repeat last jump-to-word search</b><br>(with reversed search direction)</td><td> <code>Shift + F3</code> </td><td>  <code>Shift + left click</code> (on jump-to-word button)   <b>or</b>   <code>right click</code> (on jump-to-word button)   <b>or</b><br><code>mouse wheel up</code> (while on a jump-to-word button) </td></tr>
+<tr><td>  </td><td>  </td><td>  </td></tr>
+<tr><td> <b>Select text in search box</b> </td><td> <code>Ctrl + K</code> </td><td> <code>right click</code> (into search box) </td></tr>
+<tr><td>  </td><td>  </td><td>  </td></tr>
+<tr><td> <b>Open options dialog</b> </td><td>  </td><td> <code>middle click</code> (on highlighter button) </td></tr></tbody></table>
+
+
+<h2>Hidden Settings</h2>
+
+There are some hidden settings that are not available in the options dialog or through any shortcut but might still be useful for a small portion of users.<br>
+<br>
+To access them you need to edit your advanced Firefox settings (type <code>about:config</code> into the location bar and confirm with <code>Enter</code>). However if you're not familiar with the advanced settings dialog or don't understand what a setting does you shouldn't proceed.<br>
+<br>
+<table><thead><th> <b>Preference Name</b> </th><th> <b>Description</b> </th></thead><tbody>
+<tr><td> <code>extensions.searchwp.highlight.maxColorizedHighlights</code> </td><td> Sets the maximum number of search terms that will be highlighted by SearchWP. If there are more occurrences of the search terms on the current page SearchWP switches to Firefox's built-in (monochrome) highlighting which is considerably faster. If you're experiencing performance problems on pages with many hits (and are okay with monochrome highlighting on these pages) you can lower this value. </td></tr>
+<tr><td> <code>extensions.searchwp.highlight.overlaps.displayMode</code> </td><td> Determines what happens if two highlights overlap each other (e.g. suppose you're searching for <i>bug</i> and <i>debugger</i>). Possible values:<br><b>0</b> (overwrite): the highlighting is simply done "on top" of each other, effectively overwriting any previous highlighting color.<br><b>1</b> (fixed): creates a solid color in the overlap region which is fixed.<br><b>2</b> (transparent): highlights are partially transparent; therefore color values are added in the overlap region.<br><b>3</b> (multiply): color values are multiplied in the overlap region which looks nice but has a considerable performance impact. </td></tr>
+<tr><td> <code>extensions.searchwp.highlight.tokensCount</code> </td><td> Specifies the number of different highlighting colors used for search terms. The maximum value is <b>5</b> unless you add additional user defined highlighting colors. </td></tr>
