@@ -53,8 +53,11 @@ There are some hidden settings that are not available in the options dialog or t
 
 To access them you need to edit your advanced Firefox settings (type `about:config` into the location bar and confirm with `Enter`). However if you're not familiar with the advanced settings dialog or don't understand what a setting does you shouldn't proceed.
 
-| **Preference Name** | **Description** |
-|---------------------|-----------------|
-| `extensions.searchwp.highlight.maxColorizedHighlights` | Sets the maximum number of search terms that will be highlighted by SearchWP. If there are more occurrences of the search terms on the current page SearchWP switches to Firefox's built-in (monochrome) highlighting which is considerably faster. If you're experiencing performance problems on pages with many hits (and are okay with monochrome highlighting on these pages) you can lower this value. |
-| `extensions.searchwp.highlight.overlaps.displayMode` | Determines what happens if two highlights overlap each other (e.g. suppose you're searching for _bug_ and _debugger_). Possible values:<br>**0** (overwrite): the highlighting is simply done "on top" of each other, effectively overwriting any previous highlighting color.<br>**1** (fixed): creates a solid color in the overlap region which is fixed.<br>**2** (transparent): highlights are partially transparent; therefore color values are added in the overlap region.<br>**3** (multiply): color values are multiplied in the overlap region which looks nice but has a considerable performance impact. |
-| `extensions.searchwp.highlight.tokensCount` | Specifies the number of different highlighting colors used for search terms. The maximum value is **5** unless you add additional user defined highlighting colors. |
+<dl>
+  <dt><code>extensions.searchwp.highlight.maxColorizedHighlights</code></dt>
+  <dd>Sets the maximum number of search terms that will be highlighted by SearchWP. If there are more occurrences of the search terms on the current page SearchWP switches to Firefox's built-in (monochrome) highlighting which is considerably faster. If you're experiencing performance problems on pages with many hits (and are okay with monochrome highlighting on these pages) you can lower this value.</dd>
+  <dt><code>extensions.searchwp.highlight.overlaps.displayMode</code></dt>
+  <dd>Determines what happens if two highlights overlap each other (e.g. suppose you're searching for <i>bug</i> and <i>debugger</i>).<br><br><i>Possible values:</i><br><b>0</b> (overwrite) – the highlighting is simply done "on top" of each other, effectively overwriting any previous highlighting color.<br><b>1</b> (fixed) – creates a solid color in the overlap region which is fixed.<br><b>2</b> (transparent) – highlights are partially transparent; therefore color values are added in the overlap region.<br><b>3</b> (multiply) – color values are multiplied in the overlap region which looks nice but has a considerable performance impact.</dd>
+  <dt><code>extensions.searchwp.highlight.tokensCount</code></dt>
+  <dd>Specifies the number of different highlighting colors used for search terms. The maximum value is <b>5</b> unless you add additional user defined highlighting colors.</dd>
+</dl>
