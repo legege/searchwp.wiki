@@ -1,7 +1,4 @@
-<h1>Documentation</h1>
-
-
-# Installation #
+# Installation
 
 If you have not installed SearchWP yet you can do so from [its add-on page](http://addons.mozilla.org/firefox/addon/searchwp/) on addons.mozilla.org.
 
@@ -9,7 +6,7 @@ After installation you have to restart Firefox for the changes to take effect. O
 
 ![http://searchwp.googlecode.com/svn/meta/doc_icon.png](http://searchwp.googlecode.com/svn/meta/doc_icon.png)
 
-## Manually adding, moving or removing the highlighter button ##
+## Manually adding, moving or removing the highlighter button
 
 If you want to manually (re-)add, move or remove the SearchWP highlighter button follow Mozilla's guidelines for [customizing Firefox](http://support.mozilla.org/kb/customize-firefox-controls-buttons-and-toolbars).
 
@@ -17,14 +14,14 @@ In short you have to either navigate to _View > Toolbars > Customize..._ or righ
 
 Find the highlighter button (labeled "Highlight") and drag it around with the mouse to a position of your liking. To remove the button simply pull it into the _Additional Tools and Features_ area and exit the customization dialog (you'll still be able to control SearchWP via the [options dialog](#Configuration.md) or by using [keyboard shortcuts](#Keyboard_Shortcuts_and_Mouse_Combinations.md)).
 
-# Usage #
+# Usage
 
   * Jump-to-word buttons are enabled by default. Just enter some text into the search-box and hit enter (or click somewhere outside the box). Your search terms will turn into buttons. Just click on any of those word buttons and SearchWP will search the first occurrence of this word on the currently loaded page for you!
   * To enable highlighting just click on the highlighter button. All occurrences of words entered in the search-box will be highlighted on the currently loaded page. Each search term will be highlighted in a different color so they are easily distinguishable.
 
 To see some examples of SearchWP in action have a look at our [screen shots page](Screenshots.md).
 
-## Configuration ##
+## Configuration
 
 To configure SearchWP open its options dialog. It's accessible from Firefox's Add-ons Manager (_Tools > Add-ons_). Find SearchWP in the _Extensions_ tab and click _Options_. Alternatively you can access the options dialog by middle clicking the highlighter button.
 
@@ -36,7 +33,7 @@ To configure SearchWP open its options dialog. It's accessible from Firefox's Ad
 
 Note that most of these options are also accessible by using the handy keyboard shortcuts and mouse combinations described in the next section!
 
-## Keyboard Shortcuts and Mouse Combinations ##
+## Keyboard Shortcuts and Mouse Combinations
 
 | | **Keyboard shortcut(s)** | **Mouse Combination(s)** |
 |:|:-------------------------|:-------------------------|
@@ -50,8 +47,7 @@ Note that most of these options are also accessible by using the handy keyboard 
 <tr><td>  </td><td>  </td><td>  </td></tr>
 <tr><td> <b>Open options dialog</b> </td><td>  </td><td> <code>middle click</code> (on highlighter button) </td></tr></tbody></table>
 
-
-<h2>Hidden Settings</h2>
+## Hidden Settings
 
 There are some hidden settings that are not available in the options dialog or through any shortcut but might still be useful for a small portion of users.<br>
 <br>

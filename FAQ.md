@@ -1,7 +1,4 @@
-<h1>FAQ</h1>
-
-
-## How do I change highlighting colors? ##
+## How do I change highlighting colors?
 
 You have to set custom CSS rules in the files `userContent.css` and `userChrome.css` files. They are located in the folder `chrome` in your [Firefox profile directory](http://support.mozilla.org/kb/profiles-where-firefox-stores-user-data) (if they do not exist create them).
 
@@ -9,7 +6,7 @@ The following is an example using SearchWP's default colors.
 
 `userChrome.css`
 ```
-@namespace url("http://www.mozilla.org/keymaster/gatekeeper/there.is.only.xul"); 
+@namespace url("http://www.mozilla.org/keymaster/gatekeeper/there.is.only.xul");
 
 .searchbox-token {
   background: #dee7f8;
@@ -72,7 +69,7 @@ The following is an example using SearchWP's default colors.
 }
 ```
 
-## How do I prevent search terms to change horizontal position when turning into jump-to-word buttons? ##
+## How do I prevent search terms to change horizontal position when turning into jump-to-word buttons?
 
 You can add the following to your `userChrome.css`:
 ```
@@ -88,6 +85,6 @@ You can add the following to your `userChrome.css`:
 }
 ```
 
-## Why is an extra search term called "undefined" shown, whenever I enter something in the search box? ##
+## Why is an extra search term called "undefined" shown, whenever I enter something in the search box?
 
 Uninstall the McAfee SiteAdvisor add-on. It causes many problems not only with SearchWP but with other add-ons too.

@@ -1,6 +1,6 @@
 Your feedback is important to me. I'll try to add new features regularly as time permits.
 
-# New features #
+# New features
   * Enable making a word list not to mark or display (like in, the, at, a)
 
   * Make it possible to find words "loosely", kind of like Google does? For instance, "test-search" would be able to find "test-search", "test search", "testsearch", and so on in the page.
@@ -11,10 +11,10 @@ Your feedback is important to me. I'll try to add new features regularly as time
 
   * Integrate with the quicksearch (search as you type from the searchbox)
 
-# Improvements #
+# Improvements
 
   * Highlighting is too slow. Implement a faster algorithm (See [issue 39](https://code.google.com/p/searchwp/issues/detail?id=39))
   * ~~Some words are missed when highlighting: "my test phrase" in~~<b>my</b> <i>test</i> <b>phrase</b>~~(See [issue 9](https://code.google.com/p/searchwp/issues/detail?id=9))~~
 
-# Suggested, but not directly related to SearchWP #
+# Suggested, but not directly related to SearchWP
   * Keep search history in Chronological order and retain it between searches
