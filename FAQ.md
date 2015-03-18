@@ -1,3 +1,10 @@
+### Page Contents
+* [How do I change highlighting colors?](#how-do-i-change-highlighting-colors)
+* [How do I prevent search terms to change horizontal position when turning into jump-to-word buttons?](#how-do-i-prevent-search-terms-to-change-horizontal-position-when-turning-into-jump-to-word-buttons)
+* [Why is an extra search term called "undefined" shown, whenever I enter something in the search box?](#why-is-an-extra-search-term-called-undefined-shown-whenever-i-enter-something-in-the-search-box)
+
+***
+
 ## How do I change highlighting colors?
 
 You have to set custom CSS rules in the files `userContent.css` and `userChrome.css`. They are located in the folder `chrome` in your [Firefox profile directory](http://support.mozilla.org/kb/profiles-where-firefox-stores-user-data) (if they do not exist create them).

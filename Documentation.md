@@ -1,3 +1,13 @@
+### Page Contents
+* [Installation](#installation)
+  * [Manually adding, moving or removing the highlighter button](##manually-adding-moving-or-removing-the-highlighter-button)
+* [Usage](#usage)
+  * [Configuration](#configuration)
+  * [Keyboard Shortcuts and Mouse Combinations](#keyboard-shortcuts-and-mouse-combinations)
+  * [Hidden Settings](#hidden-settings)
+
+***
+
 # Installation
 
 If you have not installed SearchWP yet you can do so from [its add-on page](http://addons.mozilla.org/addon/searchwp/) on addons.mozilla.org.
