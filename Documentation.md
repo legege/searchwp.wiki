@@ -1,8 +1,8 @@
 # Installation
 
-If you have not installed SearchWP yet you can do so from [its add-on page](http://addons.mozilla.org/firefox/addon/searchwp/) on addons.mozilla.org.
+If you have not installed SearchWP yet you can do so from [its add-on page](http://addons.mozilla.org/addon/searchwp/) on addons.mozilla.org.
 
-After installation you have to restart Firefox for the changes to take effect. On startup SearchWP will automatically add the highlighter button to the tool-bar. It should be located directly after the search-box as visible in the screen-shot below and you're good to go. If for some reason you do _not_ see the button you can try to add it manually as [described below](#Manually_adding,_moving_or_removing_the_highlighter_button.md).
+After installation you have to restart Firefox for the changes to take effect. On startup SearchWP will automatically add the highlighter button to the tool-bar. It should be located directly after the search-box as visible in the screen-shot below and you're good to go. If for some reason you do _not_ see the button you can try to add it manually as [described below](#manually-adding-moving-or-removing-the-highlighter-button).
 
 ![https://raw.githubusercontent.com/wiki/legege/searchwp/screenshots/doc_icon.png](https://raw.githubusercontent.com/wiki/legege/searchwp/screenshots/doc_icon.png)
 
@@ -12,7 +12,7 @@ If you want to manually (re-)add, move or remove the SearchWP highlighter button
 
 In short you have to either navigate to _View > Toolbars > Customize..._ or right click somewhere on the tool-bar and choose _Customize..._ from the context menu.
 
-Find the highlighter button (labeled "Highlight") and drag it around with the mouse to a position of your liking. To remove the button simply pull it into the _Additional Tools and Features_ area and exit the customization dialog (you'll still be able to control SearchWP via the [options dialog](#Configuration.md) or by using [keyboard shortcuts](#Keyboard_Shortcuts_and_Mouse_Combinations.md)).
+Find the highlighter button (labeled "Highlight") and drag it around with the mouse to a position of your liking. To remove the button simply pull it into the _Additional Tools and Features_ area and exit the customization dialog (you'll still be able to control SearchWP via the [options dialog](#configuration) or by using [keyboard shortcuts](#keyboard-shortcuts-and-mouse-combinations)).
 
 # Usage
 
