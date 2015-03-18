@@ -1,11 +1,11 @@
 ## How do I change highlighting colors?
 
-You have to set custom CSS rules in the files `userContent.css` and `userChrome.css` files. They are located in the folder `chrome` in your [Firefox profile directory](http://support.mozilla.org/kb/profiles-where-firefox-stores-user-data) (if they do not exist create them).
+You have to set custom CSS rules in the files `userContent.css` and `userChrome.css`. They are located in the folder `chrome` in your [Firefox profile directory](http://support.mozilla.org/kb/profiles-where-firefox-stores-user-data) (if they do not exist create them).
 
 The following is an example using SearchWP's default colors.
 
-`userChrome.css`
-```
+**`userChrome.css`**
+```CSS
 @namespace url("http://www.mozilla.org/keymaster/gatekeeper/there.is.only.xul");
 
 .searchbox-token {
@@ -41,9 +41,8 @@ The following is an example using SearchWP's default colors.
 ...
 ```
 
-
-`userContent.css`
-```
+**`userContent.css`**
+```CSS
 .searchwp-term {
   color: black;
 }
@@ -72,7 +71,7 @@ The following is an example using SearchWP's default colors.
 ## How do I prevent search terms to change horizontal position when turning into jump-to-word buttons?
 
 You can add the following to your `userChrome.css`:
-```
+```CSS
 .searchbox-tokens-container {
   -moz-margin-start: 0;
   -moz-margin-end: 0;
