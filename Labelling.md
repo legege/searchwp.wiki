@@ -1,6 +1,0 @@
-Custom labels explained:
-
-| **`Conflict`** | Conflict with other extensions is the cause of the problem. |
-|:---------------|:------------------------------------------------------------|
-| **`AppBug`** | The issue is actually because of an Firefox bug. |
-| **`Localization`** | New translation or changes to existent ones. |
