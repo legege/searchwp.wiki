@@ -35,25 +35,26 @@ Note that most of these options are also accessible by using the handy keyboard 
 
 ## Keyboard Shortcuts and Mouse Combinations
 
-| | **Keyboard shortcut(s)** | **Mouse Combination(s)** |
-|:|:-------------------------|:-------------------------|
+|   | Keyboard shortcut(s) | Mouse Combination(s) |
+|:--|:---------------------|:---------------------|
 | **Enable highlighting** | `F8` | `left click` (on highlighter button) |
-| **Enable case sensitive highlighting** | `Ctrl + F8`   **or**   `Alt + F8` |  `Ctrl + left click` (on highlighter button)   **or**   `Alt + left click` (on highlighter button) |
-|  |  |  |
-| **Repeat last jump-to-word search** | `F3` | `left click` (on jump-to-word button)   **or**<br><code>mouse wheel down</code> (while on a jump-to-word button) <br>
-<tr><td> <b>Repeat last jump-to-word search</b><br>(with reversed search direction)</td><td> <code>Shift + F3</code> </td><td>  <code>Shift + left click</code> (on jump-to-word button)   <b>or</b>   <code>right click</code> (on jump-to-word button)   <b>or</b><br><code>mouse wheel up</code> (while on a jump-to-word button) </td></tr>
-<tr><td>  </td><td>  </td><td>  </td></tr>
-<tr><td> <b>Select text in search box</b> </td><td> <code>Ctrl + K</code> </td><td> <code>right click</code> (into search box) </td></tr>
-<tr><td>  </td><td>  </td><td>  </td></tr>
-<tr><td> <b>Open options dialog</b> </td><td>  </td><td> <code>middle click</code> (on highlighter button) </td></tr></tbody></table>
+| **Enable case sensitive highlighting** | `Ctrl + F8` **or**<br>`Alt + F8` | `Ctrl + left click` (on highlighter button) **or**<br> `Alt + left click` (on highlighter button) |
+| | | |
+| **Repeat last jump-to-word search** | `F3` | `left click` (on jump-to-word button) **or**<br>`mouse wheel down` (while on a jump-to-word button) <br>
+| **Repeat last jump-to-word search**<br>(with reversed search direction)| `Shift + F3` | `Shift + left click` (on jump-to-word button) **or**<br> `right click` (on jump-to-word button) **or**<br>`mouse wheel up` (while on a jump-to-word button) |
+| | | |
+| **Select text in search box** | `Ctrl + K` | `right click` (into search box) |
+| | | |
+| **Open options dialog** | | `middle click` (on highlighter button) |
 
 ## Hidden Settings
 
-There are some hidden settings that are not available in the options dialog or through any shortcut but might still be useful for a small portion of users.<br>
-<br>
-To access them you need to edit your advanced Firefox settings (type <code>about:config</code> into the location bar and confirm with <code>Enter</code>). However if you're not familiar with the advanced settings dialog or don't understand what a setting does you shouldn't proceed.<br>
-<br>
-<table><thead><th> <b>Preference Name</b> </th><th> <b>Description</b> </th></thead><tbody>
-<tr><td> <code>extensions.searchwp.highlight.maxColorizedHighlights</code> </td><td> Sets the maximum number of search terms that will be highlighted by SearchWP. If there are more occurrences of the search terms on the current page SearchWP switches to Firefox's built-in (monochrome) highlighting which is considerably faster. If you're experiencing performance problems on pages with many hits (and are okay with monochrome highlighting on these pages) you can lower this value. </td></tr>
-<tr><td> <code>extensions.searchwp.highlight.overlaps.displayMode</code> </td><td> Determines what happens if two highlights overlap each other (e.g. suppose you're searching for <i>bug</i> and <i>debugger</i>). Possible values:<br><b>0</b> (overwrite): the highlighting is simply done "on top" of each other, effectively overwriting any previous highlighting color.<br><b>1</b> (fixed): creates a solid color in the overlap region which is fixed.<br><b>2</b> (transparent): highlights are partially transparent; therefore color values are added in the overlap region.<br><b>3</b> (multiply): color values are multiplied in the overlap region which looks nice but has a considerable performance impact. </td></tr>
-<tr><td> <code>extensions.searchwp.highlight.tokensCount</code> </td><td> Specifies the number of different highlighting colors used for search terms. The maximum value is <b>5</b> unless you add additional user defined highlighting colors. </td></tr>
+There are some hidden settings that are not available in the options dialog or through any shortcut but might still be useful for a small portion of users.
+
+To access them you need to edit your advanced Firefox settings (type `about:config` into the location bar and confirm with `Enter`). However if you're not familiar with the advanced settings dialog or don't understand what a setting does you shouldn't proceed.
+
+| **Preference Name** | **Description** |
+|---------------------|-----------------|
+| `extensions.searchwp.highlight.maxColorizedHighlights` | Sets the maximum number of search terms that will be highlighted by SearchWP. If there are more occurrences of the search terms on the current page SearchWP switches to Firefox's built-in (monochrome) highlighting which is considerably faster. If you're experiencing performance problems on pages with many hits (and are okay with monochrome highlighting on these pages) you can lower this value. |
+| `extensions.searchwp.highlight.overlaps.displayMode` | Determines what happens if two highlights overlap each other (e.g. suppose you're searching for _bug_ and _debugger_). Possible values:<br>**0** (overwrite): the highlighting is simply done "on top" of each other, effectively overwriting any previous highlighting color.<br>**1** (fixed): creates a solid color in the overlap region which is fixed.<br>**2** (transparent): highlights are partially transparent; therefore color values are added in the overlap region.<br>**3** (multiply): color values are multiplied in the overlap region which looks nice but has a considerable performance impact. |
+| `extensions.searchwp.highlight.tokensCount` | Specifies the number of different highlighting colors used for search terms. The maximum value is **5** unless you add additional user defined highlighting colors. |
