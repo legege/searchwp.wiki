@@ -7,29 +7,29 @@
     * added controls for highlighting state and case sensitive mode
     * now accessible by middle clicking the highlighter button
   * Improved: Toolbar button should look more consistent with other toolbar buttons now.
-  * Fixed: State of highlighter button (checked/unchecked) was not distinguishable in Australis theme. ([issue 95](https://code.google.com/p/searchwp/issues/detail?id=95))
-  * Fixed: Generously binding to search box class name could cause incompatibilities with other add-ons. ([issue 97](https://code.google.com/p/searchwp/issues/detail?id=97))
+  * Fixed: State of highlighter button (checked/unchecked) was not distinguishable in Australis theme. ([issue 95](https://github.com/legege/searchwp/issues/95))
+  * Fixed: Generously binding to search box class name could cause incompatibilities with other add-ons. ([issue 97](https://github.com/legege/searchwp/issues/97))
 
 ## SearchWP 2.6.3 (December 25th, 2013)
-  * Changed: Token buttons less rounded on Windows and Linux. ([issue 87](https://code.google.com/p/searchwp/issues/detail?id=87))
-  * Fixed: Jump-to-word not working in Firefox 25. ([issue 90](https://code.google.com/p/searchwp/issues/detail?id=90))
-  * Fixed: Input text slightly visible at left of first token. ([issue 88](https://code.google.com/p/searchwp/issues/detail?id=88))
-  * Fixed: When grouping of tokens in a single menu is activated, space between search text and the menu icon is added. ([issue 81](https://code.google.com/p/searchwp/issues/detail?id=81), [issue 86](https://code.google.com/p/searchwp/issues/detail?id=86))
-  * Fixed: Token buttons are not rounded since Firefox 13. ([issue 82](https://code.google.com/p/searchwp/issues/detail?id=82))
+  * Changed: Token buttons less rounded on Windows and Linux. ([issue 87](https://github.com/legege/searchwp/issues/87))
+  * Fixed: Jump-to-word not working in Firefox 25. ([issue 90](https://github.com/legege/searchwp/issues/90))
+  * Fixed: Input text slightly visible at left of first token. ([issue 88](https://github.com/legege/searchwp/issues/88))
+  * Fixed: When grouping of tokens in a single menu is activated, space between search text and the menu icon is added. ([issue 81](https://github.com/legege/searchwp/issues/81), [issue 86](https://github.com/legege/searchwp/issues/86))
+  * Fixed: Token buttons are not rounded since Firefox 13. ([issue 82](https://github.com/legege/searchwp/issues/82))
 
 ## SearchWP 2.6.2 (November 28th, 2011)
-  * Fixed: Tokens cause search-bar to shrink in height with Firefox 8. ([issue 76](https://code.google.com/p/searchwp/issues/detail?id=76))
-  * New translation: Swedish. ([issue 75](https://code.google.com/p/searchwp/issues/detail?id=75))
+  * Fixed: Tokens cause search-bar to shrink in height with Firefox 8. ([issue 76](https://github.com/legege/searchwp/issues/76))
+  * New translation: Swedish. ([issue 75](https://github.com/legege/searchwp/issues/75))
   * Speed improvements on highlighting.
 
 ## SearchWP 2.6.1 (November 16th, 2011)
-  * Fixed: Fx App Menu button color does not change when stopping Private Browsing mode. ([issue 71](https://code.google.com/p/searchwp/issues/detail?id=71))
-  * Fixed: Tokens cause urlbar to change in height with Firefox 9+. ([issue 72](https://code.google.com/p/searchwp/issues/detail?id=72))
+  * Fixed: Fx App Menu button color does not change when stopping Private Browsing mode. ([issue 71](https://github.com/legege/searchwp/issues/71))
+  * Fixed: Tokens cause urlbar to change in height with Firefox 9+. ([issue 72](https://github.com/legege/searchwp/issues/72))
 
 ## SearchWP 2.6.0 (September 18th, 2011)
-  * Fixed: Context menu incomplete for text field (Show suggestions and clear history). ([issue 13](https://code.google.com/p/searchwp/issues/detail?id=13))
-  * New: Highlighting of split/overlapping terms. ([issue 5](https://code.google.com/p/searchwp/issues/detail?id=5), [issue 9](https://code.google.com/p/searchwp/issues/detail?id=9), [issue 58](https://code.google.com/p/searchwp/issues/detail?id=58))
-  * New: Fast searching by mouse scrolling over terms in all modes (buttons, grouped, edit). ([issue 67](https://code.google.com/p/searchwp/issues/detail?id=67), [issue 70](https://code.google.com/p/searchwp/issues/detail?id=70))
+  * Fixed: Context menu incomplete for text field (Show suggestions and clear history). ([issue 13](https://github.com/legege/searchwp/issues/13))
+  * New: Highlighting of split/overlapping terms. ([issue 5](https://github.com/legege/searchwp/issues/5), [issue 9](https://github.com/legege/searchwp/issues/9), [issue 58](https://github.com/legege/searchwp/issues/58))
+  * New: Fast searching by mouse scrolling over terms in all modes (buttons, grouped, edit). ([issue 67](https://github.com/legege/searchwp/issues/67), [issue 70](https://github.com/legege/searchwp/issues/70))
   * Optimize searching/highlighting.
   * Other minor improvements and fixes.
 
@@ -49,7 +49,7 @@
   * Compatibility for Firefox 3.1b2pre
 
 ## SearchWP 2.3.1 (September 5th, 2008)
-  * Fixed: [Issue 34](https://code.google.com/p/searchwp/issues/detail?id=34) (version 2.3 breaks highlighting)
+  * Fixed: [Issue 34](https://github.com/legege/searchwp/issues/34) (version 2.3 breaks highlighting)
 
 ## SearchWP 2.3 (September 3rd, 2008)
   * New: Possibility to group tokens in a single menu to avoid having tokens over the text.
@@ -62,7 +62,7 @@
   * Fixed: alignment problem on OSX
 
 ## SearchWP 2.1 (April 2nd, 2008)
-  * Fixed: On OSX, in toolbar customization, the Windows highlighting icon is used ([issue 7](https://code.google.com/p/searchwp/issues/detail?id=7))
+  * Fixed: On OSX, in toolbar customization, the Windows highlighting icon is used ([issue 7](https://github.com/legege/searchwp/issues/7))
   * Fixed: Clicking through the token drop down popup bring focus to the search box
   * Fixed: Right-click in searchbox for text copy/paste doesn't work
   * New: Middle and right-click for backward search
