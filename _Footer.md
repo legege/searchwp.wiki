@@ -1,0 +1,1 @@
+[⇒ _**SearchWP** on addons.mozilla.org_](https://addons.mozilla.org/addon/searchwp/)
