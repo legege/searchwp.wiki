@@ -1,3 +1,8 @@
+## SearchWP 3.0 (August 29th, 2016)
+  * New: Compatibility with e10s (i.e. multi-process Firefox).
+  * Fixed: When right clicking the search bar it could happen that both the context menu as well as the new search suggestions menu opened at the same time and overlayed each other.
+  * Fixed: Character encoding issue in Czech (cs) and Slovak (sk) locales.
+
 ## SearchWP 2.7.1 (February 21st, 2015)
   * Fixed: Compatibility fix for Firefox 36.0
 
